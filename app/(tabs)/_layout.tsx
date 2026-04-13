@@ -43,7 +43,7 @@ export default function TabLayout() {
             position: "absolute",
             left: 14,
             right: 14,
-            bottom: 14,
+            bottom: 42,
             height: Platform.OS === "ios" ? 78 : 68,
             paddingTop: 8,
             paddingBottom: Platform.OS === "ios" ? 20 : 10,
